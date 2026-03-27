@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Final Project</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<audio id="hoverSfx" src="sounds/hover.mp3" preload="auto"></audio>
+
+<script>
+  const sfx = document.getElementById('hoverSfx');
+
+  document.querySelectorAll('figure').forEach(f => {
+    f.addEventListener('click', () => {
+      sfx.currentTime = 0;
+      sfx.play();
+    });
+  });
+</script>
+
+<body>
+  <header>
+    <h1 id="top">Color Gallery Project</h1>
+  </header>
+
+  <main>
+    <p>
+      This project showcases a visual gallery of colors represented through images. Each color plays an important role in design, communication, and emotional perception. The layout adapts to different screen sizes, demonstrating responsive web design techniques using CSS Grid.
+    </p>
+
+    <p>
+      The gallery highlights primary and secondary colors, allowing users to explore visual aesthetics in a structured format. Additionally, accessibility features such as alternative text, reduced motion settings, and dark mode support have been implemented to enhance user experience.
+    </p>
+    
+    <div class="grid">
+        <figure>
+          <img src="images/Red.png" alt="A strong red color representing energy and passion">
+          <figcaption>Fox</figcaption>
+        </figure>
+        <figure>
+          <img src="images/Orange.jpg" alt="Bright orange color symbolizing creativity and warmth">
+          <figcaption>Mj</figcaption>
+        </figure>
+        <figure>
+          <img src="images/Yellow.jpg" alt="Yellow color representing happiness and light">
+          <figcaption>Love</figcaption>
+        </figure>
+        <figure>
+          <img src="images/Green.jpg" alt="Green color symbolizing nature and growth">
+          <figcaption>Anyie</figcaption>
+        </figure>
+        <figure>
+          <img src="images/Blue.jpg" alt="Blue color representing calm and stability">
+          <figcaption>Travel</figcaption>
+        </figure>
+        <figure>
+          <img src="images/Indigo.jpg" alt="Indigo color representing depth and intuition">
+          <figcaption>Fantasy</figcaption>
+        </figure>
+        <figure>
+          <img src="images/Purple.jpg" alt="Purple color symbolizing luxury and mystery">
+          <figcaption>Sword</figcaption>
+        </figure>
+        <figure>
+          <img src="images/Pink.jpg" alt="Pink color representing love and softness">
+          <figcaption>Perfect</figcaption>
+        </figure>
+        <figure>
+          <img src="images/White.jpg" alt="White color representing purity and simplicity">
+          <figcaption>VR</figcaption>
+        </figure>
+    </div>
+  </main>
+
+  <footer>
+    <a href="#top">Jump to the Top</a>
+  </footer>
+</body>
+
+</html>
